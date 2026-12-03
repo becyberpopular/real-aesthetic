@@ -201,9 +201,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/acne-scars-laser.webp"
-    ]
+    "preloadImages": ["/img/proc/acne-scars-laser.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Idioma",

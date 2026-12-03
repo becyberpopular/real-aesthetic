@@ -163,9 +163,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/calm-repair-facial-rosacea.webp"
-    ]
+    "preloadImages": ["/img/proc/calm-repair-facial-rosacea.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Language",

@@ -163,9 +163,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/full-transformation-package.webp"
-    ]
+    "preloadImages": ["/img/proc/full-transformation-package.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Language",

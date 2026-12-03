@@ -203,9 +203,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/lymphatic-drainage-enhancement.webp"
-    ]
+    "preloadImages": ["/img/proc/lymphatic-drainage-enhancement.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Language",

@@ -163,9 +163,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/body-sculpt-package.webp"
-    ]
+    "preloadImages": ["/img/proc/body-sculpt-package.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Language",

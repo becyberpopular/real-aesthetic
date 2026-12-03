@@ -227,9 +227,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/peptide-programs.webp"
-    ]
+    "preloadImages": ["/img/proc/peptide-programs.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Idioma",

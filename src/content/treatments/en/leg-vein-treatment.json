@@ -163,9 +163,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/leg-vein-treatment.webp"
-    ]
+    "preloadImages": ["/img/proc/leg-vein-treatment.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Language",

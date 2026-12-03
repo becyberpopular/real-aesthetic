@@ -163,9 +163,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/advanced-regenerative-facial-exosomes.webp"
-    ]
+    "preloadImages": ["/img/proc/advanced-regenerative-facial-exosomes.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Language",

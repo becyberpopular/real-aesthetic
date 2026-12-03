@@ -201,9 +201,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/lip-fillers.webp"
-    ]
+    "preloadImages": ["/img/proc/lip-fillers.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Idioma",

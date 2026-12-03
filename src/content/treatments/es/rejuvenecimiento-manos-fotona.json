@@ -195,9 +195,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/hand-rejuvenation-fotona.webp"
-    ]
+    "preloadImages": ["/img/proc/hand-rejuvenation-fotona.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Idioma",

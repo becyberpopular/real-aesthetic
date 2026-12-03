@@ -163,9 +163,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/iv-vitamin-boost.webp"
-    ]
+    "preloadImages": ["/img/proc/iv-vitamin-boost.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Language",

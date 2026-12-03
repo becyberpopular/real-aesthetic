@@ -163,9 +163,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/deep-cleanse-glow-facial.webp"
-    ]
+    "preloadImages": ["/img/proc/deep-cleanse-glow-facial.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Language",

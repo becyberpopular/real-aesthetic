@@ -95,10 +95,7 @@
         "@context": "https://schema.org",
         "@type": "MedicalProcedure",
         "name": "Endolaser para áreas pequeñas (papada, mandíbula, espalda alta)",
-        "alternateName": [
-          "Lipólisis láser subdérmica — áreas pequeñas",
-          "Endolaser papada Miami"
-        ],
+        "alternateName": ["Lipólisis láser subdérmica — áreas pequeñas", "Endolaser papada Miami"],
         "description": "Procedimiento mínimamente invasivo de lipólisis láser subdérmica con tensado simultáneo de la piel, realizado con anestesia local en áreas pequeñas como la papada, la línea mandibular y la grasa de sostén. Sesión de aproximadamente una hora. Compresión ligera durante tres días.",
         "bodyLocation": [
           "Zona submentoniana",
@@ -216,9 +213,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/endolaser-small-areas.webp"
-    ]
+    "preloadImages": ["/img/proc/endolaser-small-areas.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Idioma",

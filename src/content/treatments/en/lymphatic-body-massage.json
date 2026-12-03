@@ -163,9 +163,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/lymphatic-body-massage.webp"
-    ]
+    "preloadImages": ["/img/proc/lymphatic-body-massage.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Language",

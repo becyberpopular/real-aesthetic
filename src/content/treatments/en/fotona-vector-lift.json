@@ -163,9 +163,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/fotona-vectorlift.webp"
-    ]
+    "preloadImages": ["/img/proc/fotona-vectorlift.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Language",

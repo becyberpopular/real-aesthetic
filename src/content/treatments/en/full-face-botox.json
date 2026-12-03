@@ -201,9 +201,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/full-face-botox.webp"
-    ]
+    "preloadImages": ["/img/proc/full-face-botox.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Language",

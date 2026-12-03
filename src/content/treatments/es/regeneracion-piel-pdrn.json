@@ -201,9 +201,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/pdrn-skin-regeneration.webp"
-    ]
+    "preloadImages": ["/img/proc/pdrn-skin-regeneration.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Idioma",

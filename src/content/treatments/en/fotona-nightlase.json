@@ -163,9 +163,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/fotona-nightlase.webp"
-    ]
+    "preloadImages": ["/img/proc/fotona-nightlase.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Language",

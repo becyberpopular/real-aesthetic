@@ -163,9 +163,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/acne-reset-treatment.webp"
-    ]
+    "preloadImages": ["/img/proc/acne-reset-treatment.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Language",

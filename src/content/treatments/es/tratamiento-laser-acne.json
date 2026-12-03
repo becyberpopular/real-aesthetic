@@ -201,9 +201,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/laser-acne-treatment.webp"
-    ]
+    "preloadImages": ["/img/proc/laser-acne-treatment.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Idioma",

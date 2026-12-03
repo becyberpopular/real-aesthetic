@@ -163,9 +163,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/nasolabial-fold-filler.webp"
-    ]
+    "preloadImages": ["/img/proc/nasolabial-fold-filler.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Language",

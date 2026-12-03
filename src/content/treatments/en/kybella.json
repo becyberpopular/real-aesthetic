@@ -163,9 +163,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/kybella.webp"
-    ]
+    "preloadImages": ["/img/proc/kybella.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Language",

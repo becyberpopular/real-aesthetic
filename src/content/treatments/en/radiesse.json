@@ -209,9 +209,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/radiesse.webp"
-    ]
+    "preloadImages": ["/img/proc/radiesse.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Language",

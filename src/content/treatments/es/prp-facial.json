@@ -209,9 +209,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/prp-facial.webp"
-    ]
+    "preloadImages": ["/img/proc/prp-facial.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Idioma",

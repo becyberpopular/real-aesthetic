@@ -163,9 +163,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/iv-beauty-glow.webp"
-    ]
+    "preloadImages": ["/img/proc/iv-beauty-glow.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Language",

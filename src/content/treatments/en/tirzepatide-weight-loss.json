@@ -163,9 +163,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/tirzepatide-weight-loss.webp"
-    ]
+    "preloadImages": ["/img/proc/tirzepatide-weight-loss.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Language",

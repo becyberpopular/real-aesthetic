@@ -131,9 +131,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/skin-boosters.webp"
-    ]
+    "preloadImages": ["/img/proc/skin-boosters.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Language",

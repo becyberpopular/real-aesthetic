@@ -100,11 +100,7 @@
           "Laser-Assisted Lipolysis Small Areas Miami"
         ],
         "description": "Minimally invasive subdermal laser-assisted lipolysis with simultaneous skin tightening, performed under local anaesthesia for small areas such as the submental region, jawline, and bra fat. Approximately one hour. Light compression for three days.",
-        "bodyLocation": [
-          "Submental area",
-          "Jawline",
-          "Upper back (bra line)"
-        ],
+        "bodyLocation": ["Submental area", "Jawline", "Upper back (bra line)"],
         "procedureType": "https://schema.org/PercutaneousProcedure",
         "preparation": "Medical consultation with Ronal Perdomo Lugo, APRN, FNP-C; review of medical history, medications, BMI and skin laxity; pre-procedure photographs; instructions to avoid blood-thinning agents as advised; arrange transport home.",
         "followup": "Light compression worn for approximately three days. Lymphatic drainage massage from day three to five. Sun protection of treated area. Follow-up review in clinic; optional touch-up evaluation at three months.",
@@ -216,9 +212,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/endolaser-small-areas.webp"
-    ]
+    "preloadImages": ["/img/proc/endolaser-small-areas.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Language",

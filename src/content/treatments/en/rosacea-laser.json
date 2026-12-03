@@ -163,9 +163,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/rosacea-laser.webp"
-    ]
+    "preloadImages": ["/img/proc/rosacea-laser.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Language",

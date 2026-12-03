@@ -209,9 +209,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/localized-fat-reduction.webp"
-    ]
+    "preloadImages": ["/img/proc/localized-fat-reduction.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Idioma",

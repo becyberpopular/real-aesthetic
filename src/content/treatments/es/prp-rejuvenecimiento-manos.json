@@ -203,9 +203,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/prp-hand-rejuvenation.webp"
-    ]
+    "preloadImages": ["/img/proc/prp-hand-rejuvenation.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Idioma",

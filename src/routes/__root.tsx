@@ -6,15 +6,19 @@ import {
   useRouterState,
   HeadContent,
   Scripts,
+  type ErrorComponentProps,
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import enhanceCss from "../site/enhance.css?url";
+import chatCss from "../site/chat/chat.css?url";
 import { reportVibeError } from "../lib/vibe-error-reporting";
 import { langFromPath } from "../site/lang";
 import { BookingPopupHost } from "../site/BookingPopupHost";
 import { MetaPixel, PIXEL_ID } from "../site/MetaPixel";
+import { ChatWidget } from "../site/chat/ChatWidget";
+import { useHydrated } from "../hooks/use-hydrated";
 import NotFoundEs from "../views/es/NotFound";
 import notFoundHead from "../views/es/NotFound.head.json";
 
@@ -34,12 +38,13 @@ function NotFoundComponent() {
   );
 }
 
-function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
-  console.error(error);
+function ErrorComponent({ error, reset }: ErrorComponentProps) {
+  const err = error instanceof Error ? error : new Error(String(error));
+  console.error(err);
   const router = useRouter();
   useEffect(() => {
-    reportVibeError(error, { boundary: "tanstack_root_error_component" });
-  }, [error]);
+    reportVibeError(err, { boundary: "tanstack_root_error_component" });
+  }, [err]);
 
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
@@ -96,6 +101,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "stylesheet", href: FONTS },
       { rel: "stylesheet", href: appCss },
       { rel: "stylesheet", href: enhanceCss },
+      { rel: "stylesheet", href: chatCss },
     ],
   }),
   shellComponent: RootShell,
@@ -131,6 +137,7 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  const hydrated = useHydrated();
 
   return (
     <QueryClientProvider client={queryClient}>
@@ -138,6 +145,7 @@ function RootComponent() {
       <Outlet />
       <BookingPopupHost />
       <MetaPixel />
+      {hydrated && <ChatWidget />}
     </QueryClientProvider>
   );
 }

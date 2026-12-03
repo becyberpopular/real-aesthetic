@@ -137,9 +137,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/facial-glow-mesotherapy.webp"
-    ]
+    "preloadImages": ["/img/proc/facial-glow-mesotherapy.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Language",

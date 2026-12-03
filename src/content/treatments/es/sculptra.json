@@ -209,9 +209,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/sculptra.webp"
-    ]
+    "preloadImages": ["/img/proc/sculptra.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Idioma",

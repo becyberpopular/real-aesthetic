@@ -273,9 +273,7 @@
         ]
       }
     ],
-    "preloadImages": [
-      "/img/proc/face-contour-package.webp"
-    ]
+    "preloadImages": ["/img/proc/face-contour-package.webp"]
   },
   "langSwitcher": {
     "ariaLabel": "Idioma",
