@@ -14,7 +14,7 @@ import cssD from "@/styles/pages/treatment-d.css?raw";
 import cssE from "@/styles/pages/treatment-e.css?raw";
 import { useTreatmentPage } from "./behaviors";
 import { openBooking } from "./booking-events";
-import { SERVICE_PRICES } from "./booking-prices";
+import { BOOKING_DEPOSIT, SERVICE_INFO } from "./booking-info";
 import { ICONS } from "./icons";
 import type { Lang } from "./lang";
 import { PageStyle } from "./PageStyle";
@@ -104,25 +104,23 @@ function Cta({ data }: { data: CtaData }) {
 // ---- Additions on top of the original page design (classes ra-x-*; "ra-x-chrome" = not part of the live markup) ----
 
 const CAL_ID = /widget\/booking\/([A-Za-z0-9]+)/;
-const dollars = (p: string) => Number((p.match(/\$([\d,]+)/)?.[1] ?? "0").replace(/,/g, ""));
 
-/** "$550 · 30 min", or "From $1,700" when the hero offers several areas. */
+/** "$50 deposit to book · 30 min" (no prices on the site: the price is set at the evaluation). */
 function heroPrice(data: CtaData, lang: Lang) {
   const anchors = data.multi ? data.multi.buttons : data.cta ? [data.cta] : [];
   const items = anchors.flatMap((a) => {
-    const p = SERVICE_PRICES[a.href.match(CAL_ID)?.[1] ?? ""];
+    const p = SERVICE_INFO[a.href.match(CAL_ID)?.[1] ?? ""];
     return p ? [p] : [];
   });
   const first = items[0];
   if (!first) return null;
   const minutes = new Set(items.map((p) => p.minutes));
   const duration = minutes.size === 1 ? ` · ${first.minutes} min` : "";
-  const low = Math.min(...items.map((p) => dollars(p.en)));
-  const sameText = items.every((p) => p[lang] === first[lang]);
-  const price = sameText
-    ? first[lang]
-    : `${lang === "es" ? "Desde" : "From"} $${low.toLocaleString("en-US")}`;
-  return { price, duration, financing: low >= 1000 };
+  const price =
+    lang === "es"
+      ? `Depósito de $${BOOKING_DEPOSIT} para reservar`
+      : `$${BOOKING_DEPOSIT} deposit to book`;
+  return { price, duration, financing: items.some((p) => p.financing) };
 }
 
 function HeroPrice({ data, lang }: { data: CtaData; lang: Lang }) {
@@ -240,16 +238,12 @@ function BookChooser({ data, lang, onClose }: { data: CtaData; lang: Lang; onClo
         </div>
         <ul className="ra-x-sheet-list">
           {calendarOptions(data).map((o) => {
-            const p = SERVICE_PRICES[o.id];
+            const p = SERVICE_INFO[o.id];
             return (
               <li key={o.id}>
                 <a href={o.href} target="_blank" rel="noopener" onClick={onClose}>
                   <span className="ra-x-sheet-name">{o.label}</span>
-                  {p && (
-                    <span className="ra-x-sheet-meta">
-                      {p[lang]} · {p.minutes} min
-                    </span>
-                  )}
+                  {p && <span className="ra-x-sheet-meta">{p.minutes} min</span>}
                   <span className="ra-x-sheet-go" aria-hidden="true">
                     →
                   </span>

@@ -112,18 +112,17 @@ export default function TermsEn() {
         <h2>5. Appointments, deposits and cancellations</h2>{" "}
         <p>
           Appointments may be requested through the Site, by phone or via approved messaging
-          channels. We may require a non-refundable booking deposit to secure your slot, which will
-          be applied toward the cost of the Service rendered.
+          channels. Every Appointment is booked with a $50 deposit, which will be applied toward the
+          cost of the Service rendered. The price of the Service is set at your evaluation.
         </p>{" "}
         <ul>
           <li>
-            Cancellations made at least 48 hours in advance: deposit may be transferred to a future
-            Appointment within 90 days.
+            Cancellations are made by phone, by calling (786) 580-5702. If you cancel at least 24
+            hours in advance, you do not lose your deposit.
           </li>
           <li>
-            Cancellations made less than 48 hours in advance, no-shows or arrivals more than 15
-            minutes late: deposit is forfeited and the Appointment may be rescheduled subject to a
-            new deposit.
+            No-shows or cancellations made less than 24 hours in advance: the deposit is forfeited
+            and the Appointment may be rescheduled subject to a new deposit.
           </li>
           <li>
             We reserve the right to refuse, postpone or terminate an Appointment if, in the
@@ -132,10 +131,10 @@ export default function TermsEn() {
         </ul>{" "}
         <h2>6. Pricing, payment and refunds</h2>{" "}
         <p>
-          Prices for Services are displayed on the Site or quoted at the time of consultation and
-          are exclusive of applicable Florida sales tax where required. We accept the payment
-          methods publicly listed at our facility. Payment is due at the time the Service is
-          rendered, unless otherwise expressly agreed in writing.
+          Prices for Services are quoted at your evaluation and are exclusive of applicable Florida
+          sales tax where required. We accept the payment methods publicly listed at our facility.
+          Payment is due at the time the Service is rendered, unless otherwise expressly agreed in
+          writing.
         </p>{" "}
         <p>
           Because aesthetic Services are personalized and consumed at the time of delivery, fees

@@ -114,17 +114,18 @@ export default function TermsEs() {
         <h2>5. Citas, depósitos y cancelaciones</h2>{" "}
         <p>
           Las Citas pueden solicitarse a través del Sitio, por teléfono o por los canales de
-          mensajería autorizados. Podemos requerir un depósito de reserva no reembolsable para
-          confirmar su horario, que se aplicará al coste del Servicio efectivamente realizado.
+          mensajería autorizados. Cada Cita se reserva con un depósito de $50, que se aplicará al
+          coste del Servicio efectivamente realizado. El precio del Servicio se define en su
+          evaluación.
         </p>{" "}
         <ul>
           <li>
-            Cancelaciones con al menos 48 horas de antelación: el depósito puede transferirse a una
-            próxima Cita dentro de los siguientes 90 días.
+            Las cancelaciones se hacen por teléfono, llamando al (786) 580-5702. Si cancela con al
+            menos 24 horas de antelación, no pierde el depósito.
           </li>
           <li>
-            Cancelaciones con menos de 48 horas, ausencias o llegadas con más de 15 minutos de
-            retraso: el depósito se pierde y la Cita podrá reprogramarse sujeta a un nuevo depósito.
+            Ausencias o cancelaciones con menos de 24 horas de antelación: el depósito se pierde y
+            la Cita podrá reprogramarse sujeta a un nuevo depósito.
           </li>
           <li>
             Nos reservamos el derecho de rechazar, posponer o suspender una Cita si, a juicio del
@@ -133,11 +134,10 @@ export default function TermsEs() {
         </ul>{" "}
         <h2>6. Precios, pago y reembolsos</h2>{" "}
         <p>
-          Los precios de los Servicios se publican en el Sitio o se cotizan durante la consulta y no
-          incluyen los impuestos sobre ventas aplicables en Florida cuando correspondan. Aceptamos
-          los medios de pago que se exhiben públicamente en nuestras instalaciones. El pago debe
-          efectuarse en el momento en que se presta el Servicio, salvo que se acuerde algo distinto
-          por escrito.
+          Los precios de los Servicios se cotizan durante su evaluación y no incluyen los impuestos
+          sobre ventas aplicables en Florida cuando correspondan. Aceptamos los medios de pago que
+          se exhiben públicamente en nuestras instalaciones. El pago debe efectuarse en el momento
+          en que se presta el Servicio, salvo que se acuerde algo distinto por escrito.
         </p>{" "}
         <p>
           Dado que los Servicios estéticos son personalizados y se consumen al momento de su

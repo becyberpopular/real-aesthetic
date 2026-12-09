@@ -165,7 +165,7 @@
             "name": "How much do peptide programs cost?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Pricing depends on the tier selected and the specific peptides prescribed after consultation. Basic starts at $\\[CONFIRM\\] USD per cycle, Optimization at $\\[CONFIRM\\] USD per cycle and Elite at $\\[CONFIRM\\] USD per cycle, including required medical follow-up. The full quote is delivered in writing at the end of the consultation, with no obligation to start."
+              "text": "Pricing depends on the tier selected and the specific peptides prescribed after your evaluation, including required medical follow-up. Your exact price is given in writing at the end of the evaluation, with no obligation to start."
             }
           },
           {
@@ -324,7 +324,7 @@
         },
         {
           "q": "How much do peptide programs cost?",
-          "a": "Pricing depends on the tier selected and the specific peptides prescribed after consultation. Basic starts at $\\[CONFIRM\\] USD per cycle, Optimization at $\\[CONFIRM\\] USD per cycle and Elite at $\\[CONFIRM\\] USD per cycle, including required medical follow-up. The full quote is delivered in writing at the end of the consultation, with no obligation to start."
+          "a": "Pricing depends on the tier selected and the specific peptides prescribed after your evaluation, including required medical follow-up. Your exact price is given in writing at the end of the evaluation, with no obligation to start."
         },
         {
           "q": "What is the monitoring schedule?",

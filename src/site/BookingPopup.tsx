@@ -2,14 +2,24 @@ import { useEffect, useRef, useState } from "react";
 import { BOOKING_CATEGORIES, bookingUrl } from "./booking-data";
 import type { Lang } from "./lang";
 
-// Name, duration and price for the pop-up header, by GHL calendar id.
+// Name, duration and the $50 deposit for the pop-up header, by GHL calendar id (the site shows no prices).
 const SERVICES = new Map(
   BOOKING_CATEGORIES.flatMap((c) => c.services.map((s) => [s.calendarId, s] as const)),
 );
 
 const T = {
-  es: { eyebrow: "Reservar cita", close: "Cerrar", loading: "Cargando calendario…" },
-  en: { eyebrow: "Book appointment", close: "Close", loading: "Loading calendar…" },
+  es: {
+    eyebrow: "Reservar cita",
+    close: "Cerrar",
+    loading: "Cargando calendario…",
+    deposit: "Depósito de $50 para reservar",
+  },
+  en: {
+    eyebrow: "Book appointment",
+    close: "Close",
+    loading: "Loading calendar…",
+    deposit: "$50 deposit to book",
+  },
 };
 
 // The calendar widget is themed in GHL with the same deep gold on ivory, so it blends into the panel.
@@ -51,7 +61,6 @@ export default function BookingPopup({
   const t = T[lang];
   const s = SERVICES.get(calendarId);
   const name = s ? (lang === "es" ? s.es : s.en) : t.eyebrow;
-  const price = s ? (lang === "es" ? s.priceEs : s.priceEn) : "";
   const [loaded, setLoaded] = useState(false);
   const closeRef = useRef<HTMLButtonElement>(null);
 
@@ -85,13 +94,8 @@ export default function BookingPopup({
             </h3>
             {s && (
               <div className="ra-bk-meta">
-                {s.minutes} min
-                {price && (
-                  <>
-                    {" · "}
-                    <span className="ra-bk-price">{price}</span>
-                  </>
-                )}
+                {s.minutes} min{" · "}
+                <span className="ra-bk-price">{t.deposit}</span>
               </div>
             )}
           </div>

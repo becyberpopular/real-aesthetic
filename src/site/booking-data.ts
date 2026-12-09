@@ -1,5 +1,6 @@
 // Bookable services shown on /reservar/ and /book/. Each one opens its own GHL calendar.
-// Generated from the GHL import + the Aug 2026 price list (Clients/Real Aesthetic Medical Spa/_build/tools/build-booking.cjs).
+// Generated from the GHL import (Clients/Real Aesthetic Medical Spa/_build/tools/build-booking.cjs). No prices: every
+// service is booked with a $50 deposit and priced at the evaluation.
 export const BOOKING_BASE = "https://api.leadconnectorhq.com/widget/booking/";
 
 export type BookingService = {
@@ -14,9 +15,8 @@ export type BookingService = {
   thumb: string;
   /** Extra search terms (everyday names like "botox", "filler"). */
   keywords: string;
-  /** Price from the clinic's price list, e.g. "$800", "Desde $1,700", "$399 al mes" ("" = not listed). */
-  priceEs: string;
-  priceEn: string;
+  /** $1,000+ on the clinic's price list: show "Financing available" (prices themselves are never shown). */
+  financing: boolean;
 };
 export type BookingCategory = { key: string; es: string; en: string; services: BookingService[] };
 
@@ -40,8 +40,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 30,
         image: "/img/doctor.webp",
         keywords: "",
-        priceEs: "",
-        priceEn: "",
+        financing: false,
         thumb: "/img/thumb/doctor.webp",
       },
       {
@@ -53,8 +52,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 30,
         image: "/img/doctor.webp",
         keywords: "",
-        priceEs: "",
-        priceEn: "",
+        financing: false,
         thumb: "/img/thumb/doctor.webp",
       },
     ],
@@ -73,8 +71,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 30,
         image: "/img/proc/fotona-vectorlift.webp",
         keywords: "fotona vectorlift",
-        priceEs: "$200",
-        priceEn: "$200",
+        financing: false,
         thumb: "/img/thumb/fotona-vectorlift.webp",
       },
       {
@@ -86,8 +83,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 30,
         image: "/img/proc/fotona-liplase.webp",
         keywords: "fotona liplase",
-        priceEs: "$300",
-        priceEn: "$300",
+        financing: false,
         thumb: "/img/thumb/fotona-liplase.webp",
       },
       {
@@ -99,8 +95,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 60,
         image: "/img/proc/fotona-nightlase.webp",
         keywords: "fotona nightlase",
-        priceEs: "$350",
-        priceEn: "$350",
+        financing: false,
         thumb: "/img/thumb/fotona-nightlase.webp",
       },
       {
@@ -114,8 +109,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 60,
         image: "/img/proc/fotona-4d-v2.webp",
         keywords: "fotona 4d laser facial",
-        priceEs: "$800",
-        priceEn: "$800",
+        financing: false,
         thumb: "/img/thumb/fotona-4d-v2.webp",
       },
       {
@@ -127,8 +121,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 60,
         image: "/img/proc/laser-acne-treatment.webp",
         keywords: "fotona active acne treatment",
-        priceEs: "$350",
-        priceEn: "$350",
+        financing: false,
         thumb: "/img/thumb/laser-acne-treatment.webp",
       },
       {
@@ -141,8 +134,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 30,
         image: "/img/proc/fotona-smootheye.webp",
         keywords: "fotona smootheye",
-        priceEs: "$400",
-        priceEn: "$400",
+        financing: false,
         thumb: "/img/thumb/fotona-smootheye.webp",
       },
       {
@@ -155,8 +147,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 60,
         image: "/img/proc/fotona-skin-resurfacing.webp",
         keywords: "",
-        priceEs: "$350",
-        priceEn: "$350",
+        financing: false,
         thumb: "/img/thumb/fotona-skin-resurfacing.webp",
       },
       {
@@ -169,8 +160,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 60,
         image: "/img/proc/fotona-skin-resurfacing.webp",
         keywords: "fotona skin resurfacing",
-        priceEs: "$500",
-        priceEn: "$500",
+        financing: false,
         thumb: "/img/thumb/fotona-skin-resurfacing.webp",
       },
       {
@@ -182,8 +172,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 60,
         image: "/img/proc/skin-tightening-enhancement.webp",
         keywords: "fotona skin tightening",
-        priceEs: "$500",
-        priceEn: "$500",
+        financing: false,
         thumb: "/img/thumb/skin-tightening-enhancement.webp",
       },
       {
@@ -196,8 +185,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 90,
         image: "/img/proc/fotona-tightsculpting.webp",
         keywords: "fotona tightsculpting",
-        priceEs: "$500",
-        priceEn: "$500",
+        financing: false,
         thumb: "/img/thumb/fotona-tightsculpting.webp",
       },
     ],
@@ -216,8 +204,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 45,
         image: "/img/proc/jawline-contouring.webp",
         keywords: "jawline filler",
-        priceEs: "$1,200",
-        priceEn: "$1,200",
+        financing: true,
         thumb: "/img/thumb/jawline-contouring.webp",
       },
       {
@@ -230,8 +217,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 60,
         image: "/img/proc/sculptra.webp",
         keywords: "sculptra biostimulator",
-        priceEs: "$800 por vial",
-        priceEn: "$800 per vial",
+        financing: false,
         thumb: "/img/thumb/sculptra.webp",
       },
       {
@@ -243,8 +229,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 45,
         image: "/img/proc/chin-augmentation.webp",
         keywords: "chin filler",
-        priceEs: "$700",
-        priceEn: "$700",
+        financing: false,
         thumb: "/img/thumb/chin-augmentation.webp",
       },
       {
@@ -256,8 +241,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 45,
         image: "/img/proc/nasolabial-fold-filler.webp",
         keywords: "nasolabial fold filler",
-        priceEs: "$700",
-        priceEn: "$700",
+        financing: false,
         thumb: "/img/thumb/nasolabial-fold-filler.webp",
       },
       {
@@ -271,8 +255,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 90,
         image: "/img/proc/facial-harmonization.webp",
         keywords: "full facial harmonization",
-        priceEs: "$3,400",
-        priceEn: "$3,400",
+        financing: true,
         thumb: "/img/thumb/facial-harmonization.webp",
       },
       {
@@ -284,8 +267,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 30,
         image: "/img/proc/botox-hyperhidrosis.webp",
         keywords: "botox hyperhidrosis",
-        priceEs: "$900",
-        priceEn: "$900",
+        financing: false,
         thumb: "/img/thumb/botox-hyperhidrosis.webp",
       },
       {
@@ -297,8 +279,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 45,
         image: "/img/proc/lip-fillers.webp",
         keywords: "lip filler",
-        priceEs: "$750",
-        priceEn: "$750",
+        financing: false,
         thumb: "/img/thumb/lip-fillers.webp",
       },
       {
@@ -311,8 +292,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 60,
         image: "/img/proc/radiesse.webp",
         keywords: "radiesse biostimulator",
-        priceEs: "$800 por jeringa",
-        priceEn: "$800 per syringe",
+        financing: false,
         thumb: "/img/thumb/radiesse.webp",
       },
       {
@@ -325,8 +305,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 30,
         image: "/img/proc/full-face-botox.webp",
         keywords: "botox full face",
-        priceEs: "$550",
-        priceEn: "$550",
+        financing: false,
         thumb: "/img/thumb/full-face-botox.webp",
       },
       {
@@ -338,8 +317,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 45,
         image: "/img/proc/under-eye-brightening.webp",
         keywords: "tear trough filler",
-        priceEs: "$800",
-        priceEn: "$800",
+        financing: false,
         thumb: "/img/thumb/under-eye-brightening.webp",
       },
       {
@@ -352,8 +330,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 30,
         image: "/img/proc/botox-bruxism-masseter.webp",
         keywords: "botox bruxism masseter",
-        priceEs: "$500",
-        priceEn: "$500",
+        financing: false,
         thumb: "/img/thumb/botox-bruxism-masseter.webp",
       },
       {
@@ -365,8 +342,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 30,
         image: "/img/doctor.webp",
         keywords: "",
-        priceEs: "",
-        priceEn: "",
+        financing: false,
         thumb: "/img/thumb/doctor.webp",
       },
     ],
@@ -385,8 +361,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 60,
         image: "/img/proc/under-eye-rejuvenation.webp",
         keywords: "skin booster therapy under eyes",
-        priceEs: "$299",
-        priceEn: "$299",
+        financing: false,
         thumb: "/img/thumb/under-eye-rejuvenation.webp",
       },
       {
@@ -400,8 +375,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 60,
         image: "/img/proc/prf-microneedling.webp",
         keywords: "prf microneedling",
-        priceEs: "$350",
-        priceEn: "$350",
+        financing: false,
         thumb: "/img/thumb/prf-microneedling.webp",
       },
       {
@@ -413,8 +387,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 60,
         image: "/img/proc/prf-under-eyes.webp",
         keywords: "prf under eyes",
-        priceEs: "$400",
-        priceEn: "$400",
+        financing: false,
         thumb: "/img/thumb/prf-under-eyes.webp",
       },
       {
@@ -428,8 +401,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 90,
         image: "/img/proc/hair-restoration-prp.webp",
         keywords: "hair restoration prp",
-        priceEs: "$450",
-        priceEn: "$450",
+        financing: false,
         thumb: "/img/thumb/hair-restoration-prp.webp",
       },
       {
@@ -441,8 +413,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 60,
         image: "/img/proc/pdrn-skin-regeneration.webp",
         keywords: "dna repair treatment pdrn facial",
-        priceEs: "$399",
-        priceEn: "$399",
+        financing: false,
         thumb: "/img/thumb/pdrn-skin-regeneration.webp",
       },
       {
@@ -454,8 +425,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 60,
         image: "/img/proc/skin-boosters.webp",
         keywords: "skin booster therapy facial mesotherapy",
-        priceEs: "$200",
-        priceEn: "$200",
+        financing: false,
         thumb: "/img/thumb/skin-boosters.webp",
       },
       {
@@ -468,8 +438,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 45,
         image: "/img/proc/hand-rejuvenation-fotona.webp",
         keywords: "hand rejuvenation",
-        priceEs: "$400",
-        priceEn: "$400",
+        financing: false,
         thumb: "/img/thumb/hand-rejuvenation-fotona.webp",
       },
       {
@@ -481,8 +450,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 60,
         image: "/img/proc/advanced-regenerative-facial-exosomes.webp",
         keywords: "advanced regenerative facial exosomes",
-        priceEs: "$400",
-        priceEn: "$400",
+        financing: false,
         thumb: "/img/thumb/advanced-regenerative-facial-exosomes.webp",
       },
       {
@@ -494,8 +462,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 60,
         image: "/img/proc/pdrn-skin-regeneration.webp",
         keywords: "pdrn chin menton",
-        priceEs: "$700",
-        priceEn: "$700",
+        financing: false,
         thumb: "/img/thumb/pdrn-skin-regeneration.webp",
       },
       {
@@ -508,8 +475,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 30,
         image: "/img/proc/prp-facial.webp",
         keywords: "prp mask mascarilla add on complemento",
-        priceEs: "$100",
-        priceEn: "$100",
+        financing: false,
         thumb: "/img/thumb/prp-facial.webp",
       },
     ],
@@ -529,8 +495,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 60,
         image: "/img/proc/deep-cleanse-glow-facial.webp",
         keywords: "deep cleanse glow facial",
-        priceEs: "$160",
-        priceEn: "$160",
+        financing: false,
         thumb: "/img/thumb/deep-cleanse-glow-facial.webp",
       },
       {
@@ -542,8 +507,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 60,
         image: "/img/proc/calm-repair-facial-rosacea.webp",
         keywords: "calm repair facial rosacea",
-        priceEs: "$180",
-        priceEn: "$180",
+        financing: false,
         thumb: "/img/thumb/calm-repair-facial-rosacea.webp",
       },
       {
@@ -555,8 +519,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 75,
         image: "/img/proc/acne-reset-treatment.webp",
         keywords: "acne reset treatment",
-        priceEs: "",
-        priceEn: "",
+        financing: false,
         thumb: "/img/thumb/acne-reset-treatment.webp",
       },
     ],
@@ -576,8 +539,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 90,
         image: "/img/proc/endolaser-large-areas.webp",
         keywords: "endolaser abdomen",
-        priceEs: "Desde $2,400",
-        priceEn: "From $2,400",
+        financing: true,
         thumb: "/img/thumb/endolaser-large-areas.webp",
       },
       {
@@ -589,8 +551,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 90,
         image: "/img/proc/endolaser-medium-areas.webp",
         keywords: "endolaser arms",
-        priceEs: "Desde $2,200",
-        priceEn: "From $2,200",
+        financing: true,
         thumb: "/img/thumb/endolaser-medium-areas.webp",
       },
       {
@@ -603,8 +564,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 90,
         image: "/img/proc/endolaser-small-areas.webp",
         keywords: "endolaser double chin",
-        priceEs: "Desde $1,700",
-        priceEn: "From $1,700",
+        financing: true,
         thumb: "/img/thumb/endolaser-small-areas.webp",
       },
       {
@@ -616,8 +576,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 90,
         image: "/img/proc/endolaser-medium-areas.webp",
         keywords: "endolaser flanks",
-        priceEs: "Desde $2,200",
-        priceEn: "From $2,200",
+        financing: true,
         thumb: "/img/thumb/endolaser-medium-areas.webp",
       },
       {
@@ -629,8 +588,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 90,
         image: "/img/proc/endolaser-small-areas.webp",
         keywords: "endolaser jawline",
-        priceEs: "Desde $2,300",
-        priceEn: "From $2,300",
+        financing: true,
         thumb: "/img/thumb/endolaser-small-areas.webp",
       },
       {
@@ -642,8 +600,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 90,
         image: "/img/proc/endolaser-large-areas.webp",
         keywords: "endolaser body combo abdomen flanks",
-        priceEs: "Desde $3,800",
-        priceEn: "From $3,800",
+        financing: true,
         thumb: "/img/thumb/endolaser-large-areas.webp",
       },
       {
@@ -655,8 +612,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 90,
         image: "/img/proc/endolaser-small-areas.webp",
         keywords: "endolaser facial combo face cara",
-        priceEs: "Desde $3,500",
-        priceEn: "From $3,500",
+        financing: true,
         thumb: "/img/thumb/endolaser-small-areas.webp",
       },
     ],
@@ -675,8 +631,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 45,
         image: "/img/proc/leg-vein-treatment.webp",
         keywords: "laser varicose veins full leg",
-        priceEs: "$500",
-        priceEn: "$500",
+        financing: false,
         thumb: "/img/thumb/leg-vein-treatment.webp",
       },
       {
@@ -688,8 +643,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 45,
         image: "/img/proc/nail-fungus-laser.webp",
         keywords: "laser onychomycosis treatment",
-        priceEs: "$200",
-        priceEn: "$200",
+        financing: false,
         thumb: "/img/thumb/nail-fungus-laser.webp",
       },
       {
@@ -701,8 +655,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 45,
         image: "/img/proc/rosacea-laser.webp",
         keywords: "telangiectasia rosacea treatment",
-        priceEs: "$300",
-        priceEn: "$300",
+        financing: false,
         thumb: "/img/thumb/rosacea-laser.webp",
       },
     ],
@@ -721,8 +674,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 60,
         image: "/img/proc/laser-hair-removal.webp",
         keywords: "laser hair removal legs women",
-        priceEs: "$300",
-        priceEn: "$300",
+        financing: false,
         thumb: "/img/thumb/laser-hair-removal.webp",
       },
       {
@@ -734,8 +686,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 45,
         image: "/img/proc/laser-hair-removal.webp",
         keywords: "laser hair removal bikini women",
-        priceEs: "$200",
-        priceEn: "$200",
+        financing: false,
         thumb: "/img/thumb/laser-hair-removal.webp",
       },
       {
@@ -747,8 +698,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 30,
         image: "/img/proc/laser-hair-removal.webp",
         keywords: "laser hair removal beard design men",
-        priceEs: "$100",
-        priceEn: "$100",
+        financing: false,
         thumb: "/img/thumb/laser-hair-removal.webp",
       },
       {
@@ -760,8 +710,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 30,
         image: "/img/proc/laser-hair-removal.webp",
         keywords: "laser hair removal upper lip women",
-        priceEs: "$70",
-        priceEn: "$70",
+        financing: false,
         thumb: "/img/thumb/laser-hair-removal.webp",
       },
       {
@@ -773,8 +722,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 30,
         image: "/img/proc/laser-hair-removal.webp",
         keywords: "laser hair removal armpits women",
-        priceEs: "$100",
-        priceEn: "$100",
+        financing: false,
         thumb: "/img/thumb/laser-hair-removal.webp",
       },
       {
@@ -786,8 +734,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 45,
         image: "/img/proc/laser-hair-removal.webp",
         keywords: "laser hair removal full beard men",
-        priceEs: "$150",
-        priceEn: "$150",
+        financing: false,
         thumb: "/img/thumb/laser-hair-removal.webp",
       },
       {
@@ -799,8 +746,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 45,
         image: "/img/proc/laser-hair-removal.webp",
         keywords: "laser hair removal back men",
-        priceEs: "$200",
-        priceEn: "$200",
+        financing: false,
         thumb: "/img/thumb/laser-hair-removal.webp",
       },
       {
@@ -812,8 +758,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 90,
         image: "/img/proc/laser-hair-removal.webp",
         keywords: "laser hair removal full body depilacion cuerpo completo",
-        priceEs: "$650",
-        priceEn: "$650",
+        financing: false,
         thumb: "/img/thumb/laser-hair-removal.webp",
       },
     ],
@@ -833,8 +778,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 60,
         image: "/img/proc/lymphatic-body-massage.webp",
         keywords: "lymphatic drainage single session",
-        priceEs: "$150",
-        priceEn: "$150",
+        financing: false,
         thumb: "/img/thumb/lymphatic-body-massage.webp",
       },
       {
@@ -846,8 +790,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 60,
         image: "/img/proc/lymphatic-facial-massage.webp",
         keywords: "lymphatic drainage facial drenaje linfatico facial massage masaje",
-        priceEs: "$120",
-        priceEn: "$120",
+        financing: false,
         thumb: "/img/thumb/lymphatic-facial-massage.webp",
       },
       {
@@ -859,8 +802,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 90,
         image: "/img/proc/lymphatic-body-massage.webp",
         keywords: "lymphatic drainage full body drenaje linfatico cuerpo completo massage masaje",
-        priceEs: "$200",
-        priceEn: "$200",
+        financing: false,
         thumb: "/img/thumb/lymphatic-body-massage.webp",
       },
       {
@@ -872,8 +814,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 60,
         image: "/img/proc/lymphatic-drainage-enhancement.webp",
         keywords: "swedish massage masaje sueco relajante",
-        priceEs: "$80",
-        priceEn: "$80",
+        financing: false,
         thumb: "/img/thumb/lymphatic-drainage-enhancement.webp",
       },
       {
@@ -885,8 +826,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 90,
         image: "/img/proc/lymphatic-drainage-enhancement.webp",
         keywords: "swedish massage masaje sueco relajante",
-        priceEs: "$120",
-        priceEn: "$120",
+        financing: false,
         thumb: "/img/thumb/lymphatic-drainage-enhancement.webp",
       },
       {
@@ -898,8 +838,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 120,
         image: "/img/proc/lymphatic-drainage-enhancement.webp",
         keywords: "swedish massage masaje sueco relajante",
-        priceEs: "$180",
-        priceEn: "$180",
+        financing: false,
         thumb: "/img/thumb/lymphatic-drainage-enhancement.webp",
       },
       {
@@ -913,8 +852,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 90,
         image: "/img/proc/body-contouring-mesotherapy.webp",
         keywords: "maderoterapia wood therapy celulitis cellulite",
-        priceEs: "$150",
-        priceEn: "$150",
+        financing: false,
         thumb: "/img/thumb/body-contouring-mesotherapy.webp",
       },
       {
@@ -926,8 +864,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 60,
         image: "/img/proc/body-sculpt-package.webp",
         keywords: "emszero ems sculpt tonificar",
-        priceEs: "5 sesiones $600 · 10 sesiones $1,100",
-        priceEn: "5 sessions $600 · 10 sessions $1,100",
+        financing: false,
         thumb: "/img/thumb/body-sculpt-package.webp",
       },
     ],
@@ -946,8 +883,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 60,
         image: "/img/proc/iv-vitamin-boost.webp",
         keywords: "iv vitamin boost",
-        priceEs: "$179",
-        priceEn: "$179",
+        financing: false,
         thumb: "/img/thumb/iv-vitamin-boost.webp",
       },
       {
@@ -959,8 +895,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 30,
         image: "/img/proc/semaglutide-weight-loss.webp",
         keywords: "medical weight loss glp 1 program",
-        priceEs: "Desde $399 al mes",
-        priceEn: "From $399/month",
+        financing: false,
         thumb: "/img/thumb/semaglutide-weight-loss.webp",
       },
       {
@@ -972,8 +907,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 30,
         image: "/img/proc/peptide-programs.webp",
         keywords: "peptide therapy performance program",
-        priceEs: "$349 al mes",
-        priceEn: "$349/month",
+        financing: false,
         thumb: "/img/thumb/peptide-programs.webp",
       },
       {
@@ -985,8 +919,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 30,
         image: "/img/proc/peptide-programs.webp",
         keywords: "peptide therapy metabolic program",
-        priceEs: "$399 al mes",
-        priceEn: "$399/month",
+        financing: false,
         thumb: "/img/thumb/peptide-programs.webp",
       },
       {
@@ -998,8 +931,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 60,
         image: "/img/proc/iv-beauty-glow.webp",
         keywords: "iv beauty glow",
-        priceEs: "$249",
-        priceEn: "$249",
+        financing: false,
         thumb: "/img/thumb/iv-beauty-glow.webp",
       },
       {
@@ -1011,8 +943,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 30,
         image: "/img/proc/nad-im-add-on.webp",
         keywords: "nad im add on",
-        priceEs: "$75",
-        priceEn: "$75",
+        financing: false,
         thumb: "/img/thumb/nad-im-add-on.webp",
       },
       {
@@ -1025,8 +956,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 60,
         image: "/img/proc/iv-immunity-energy.webp",
         keywords: "iv immunity energy",
-        priceEs: "$199",
-        priceEn: "$199",
+        financing: false,
         thumb: "/img/thumb/iv-immunity-energy.webp",
       },
       {
@@ -1038,8 +968,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 30,
         image: "/img/proc/peptide-programs.webp",
         keywords: "peptide therapy longevity program",
-        priceEs: "$300 al mes",
-        priceEn: "$300/month",
+        financing: false,
         thumb: "/img/thumb/peptide-programs.webp",
       },
       {
@@ -1051,8 +980,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 60,
         image: "/img/proc/iv-hydration-basic.webp",
         keywords: "iv hydration basic",
-        priceEs: "$150",
-        priceEn: "$150",
+        financing: false,
         thumb: "/img/thumb/iv-hydration-basic.webp",
       },
       {
@@ -1064,8 +992,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 60,
         image: "/img/proc/iv-recovery-hangover-post-workout.webp",
         keywords: "iv recovery hangover post workout",
-        priceEs: "$219",
-        priceEn: "$219",
+        financing: false,
         thumb: "/img/thumb/iv-recovery-hangover-post-workout.webp",
       },
       {
@@ -1078,8 +1005,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         minutes: 60,
         image: "/img/proc/iv-sexual-wellness-boost.webp",
         keywords: "iv sexual wellness boost",
-        priceEs: "$279",
-        priceEn: "$279",
+        financing: false,
         thumb: "/img/thumb/iv-sexual-wellness-boost.webp",
       },
     ],

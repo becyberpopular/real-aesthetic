@@ -9,7 +9,7 @@ import REP from "./reputation.json";
 import { SiteChrome } from "./SiteChrome";
 import { SiteLink } from "./SiteLink";
 
-// The catalog page's styles, plus the price line and the duration / "Book" label on each card,
+// The catalog page's styles, plus the deposit line and the duration / "Book" label on each card,
 // the trust strip under the title, and the "start here" block (consultation + signature treatments).
 const EXTRA_CSS = `
 .proc-card .card-price{margin-top:14px;font-family:'Newsreader',serif;font-weight:400;font-size:1.05rem;color:#a87a48;line-height:1.3;}
@@ -100,19 +100,21 @@ const T = {
     consult: {
       eyebrow: "¿No sabes por dónde empezar?",
       title: "Consulta inicial con Ronal Perdomo Lugo, APRN",
-      text: "30 minutos para evaluar tu piel y tus objetivos, y salir con un plan claro y su presupuesto.",
+      text: "30 minutos para evaluar tu piel y tus objetivos, y salir con un plan claro y su presupuesto. Se reserva con un depósito de $50 que se abona a tu tratamiento.",
       cta: "Reservar consulta",
     },
     essentials: { title: "Los esenciales", note: "Los tratamientos insignia de la clínica" },
-    endolaser: { name: "Endoláser", note: "7 zonas · Desde $1,700" },
+    endolaser: { name: "Endoláser", note: "7 zonas · Depósito $50" },
     eyebrow: "Todos los servicios",
     heading: ["", "servicios", " para reservar"],
-    sub: "Elige un servicio para ver su calendario y reservar al instante.",
+    sub: "Elige un servicio para ver su calendario y reservar al instante. Cada cita se reserva con un depósito de $50 que se abona a tu tratamiento; el precio se define en tu evaluación.",
     search: "Busca un servicio — ej. 'Botox', 'Fotona', 'IV'…",
     all: "Todos",
     empty: "No hay servicios que coincidan con tu búsqueda.",
     book: "Reservar",
     financing: "Financiación disponible",
+    deposit: "Depósito de $50 para reservar",
+    depositShort: "Depósito $50",
     bar: {
       aria: "Navegación móvil",
       home: "Inicio",
@@ -145,19 +147,21 @@ const T = {
     consult: {
       eyebrow: "Not sure where to start?",
       title: "Initial consultation with Ronal Perdomo Lugo, APRN",
-      text: "30 minutes to assess your skin and your goals, and leave with a clear plan and what it costs.",
+      text: "30 minutes to assess your skin and your goals, and leave with a clear plan and what it costs. Booked with a $50 deposit that goes toward your treatment.",
       cta: "Book consultation",
     },
     essentials: { title: "The essentials", note: "The clinic's signature treatments" },
-    endolaser: { name: "Endolaser", note: "7 areas · From $1,700" },
+    endolaser: { name: "Endolaser", note: "7 areas · $50 deposit" },
     eyebrow: "All services",
     heading: ["", "services", " to book"],
-    sub: "Pick a service to see its calendar and book on the spot.",
+    sub: "Pick a service to see its calendar and book on the spot. Every visit is booked with a $50 deposit that goes toward your treatment; the price is set at your evaluation.",
     search: "Search services — e.g. 'Botox', 'Fotona', 'IV'…",
     all: "All",
     empty: "No services match your search.",
     book: "Book",
     financing: "Financing available",
+    deposit: "$50 deposit to book",
+    depositShort: "$50 deposit",
     bar: {
       aria: "Mobile navigation",
       home: "Home",
@@ -185,7 +189,6 @@ const ENDOLASER_THUMB =
 const NAV_LINK_STYLE = { color: "inherit", textDecoration: "none" };
 // Accent- and case-insensitive search ("depilacion" finds "Depilación").
 const fold = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
-const dollars = (p: string) => Number((p.match(/\$([\d,]+)/)?.[1] ?? "0").replace(/,/g, ""));
 
 /** /reservar/ and /book/: every bookable service, each opening its own GHL calendar in a pop-up. */
 export function BookingPage({ lang, category }: { lang: Lang; category?: string | undefined }) {
@@ -221,7 +224,6 @@ export function BookingPage({ lang, category }: { lang: Lang; category?: string 
             ...s,
             name: lang === "es" ? s.es : s.en,
             desc: lang === "es" ? s.descEs : s.descEn,
-            price: lang === "es" ? s.priceEs : s.priceEn,
             category: lang === "es" ? c.es : c.en,
           }))
           .filter(
@@ -346,7 +348,6 @@ export function BookingPage({ lang, category }: { lang: Lang; category?: string 
               const s = SERVICES.get(id);
               if (!s) return null;
               const name = lang === "es" ? s.es : s.en;
-              const price = lang === "es" ? s.priceEs : s.priceEn;
               return (
                 <a
                   key={id}
@@ -359,8 +360,7 @@ export function BookingPage({ lang, category }: { lang: Lang; category?: string 
                   <span>
                     <strong>{name}</strong>
                     <small>
-                      {price ? `${price} · ` : ""}
-                      {s.minutes} min
+                      {t.depositShort} · {s.minutes} min
                     </small>
                   </span>
                 </a>
@@ -438,8 +438,8 @@ export function BookingPage({ lang, category }: { lang: Lang; category?: string 
                   <div className="card-body">
                     <div className="card-name">{s.name}</div>
                     {s.desc && <div className="card-tag">{s.desc}</div>}
-                    {s.price && <div className="card-price">{s.price}</div>}
-                    {dollars(s.price) >= 1000 && <div className="ra-x-fin">{t.financing}</div>}
+                    <div className="card-price">{t.deposit}</div>
+                    {s.financing && <div className="ra-x-fin">{t.financing}</div>}
                     <div className="card-meta">
                       {s.minutes} min · {t.book} →
                     </div>

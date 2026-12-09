@@ -165,7 +165,7 @@
             "name": "¿Cuánto cuesta el programa?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "El precio depende del nivel y de los péptidos prescritos tras la consulta. Basic desde $\\[CONFIRM\\] USD por ciclo, Optimization desde $\\[CONFIRM\\] USD por ciclo y Elite desde $\\[CONFIRM\\] USD por ciclo, incluyendo el seguimiento médico necesario. El presupuesto detallado se entrega por escrito al final de la consulta, sin compromiso de iniciar el tratamiento."
+              "text": "El precio depende del nivel y de los péptidos prescritos tras tu evaluación, incluyendo el seguimiento médico necesario. Tu precio exacto se entrega por escrito al final de la evaluación, sin compromiso de iniciar el tratamiento."
             }
           },
           {
@@ -332,7 +332,7 @@
         },
         {
           "q": "¿Cuánto cuesta el programa?",
-          "a": "El precio depende del nivel y de los péptidos prescritos tras la consulta. Basic desde $\\[CONFIRM\\] USD por ciclo, Optimization desde $\\[CONFIRM\\] USD por ciclo y Elite desde $\\[CONFIRM\\] USD por ciclo, incluyendo el seguimiento médico necesario. El presupuesto detallado se entrega por escrito al final de la consulta, sin compromiso de iniciar el tratamiento."
+          "a": "El precio depende del nivel y de los péptidos prescritos tras tu evaluación, incluyendo el seguimiento médico necesario. Tu precio exacto se entrega por escrito al final de la evaluación, sin compromiso de iniciar el tratamiento."
         },
         {
           "q": "¿Cuál es el calendario de seguimiento?",
