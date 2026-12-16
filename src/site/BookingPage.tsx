@@ -1,6 +1,7 @@
 import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import css from "@/styles/pages/procedures.css?raw";
 import { BOOKING_CATEGORIES, bookingUrl, type BookingService } from "./booking-data";
+import { bookingPrice } from "./booking-price";
 import { useHeroNav } from "./behaviors";
 import { CalendarIcon, HomeIcon, SparkleIcon, StarIcon, WhatsAppIcon } from "./icons";
 import type { Lang } from "./lang";
@@ -100,20 +101,19 @@ const T = {
     consult: {
       eyebrow: "¿No sabes por dónde empezar?",
       title: "Consulta inicial con Ronal Perdomo Lugo, APRN",
-      text: "30 minutos para evaluar tu piel y tus objetivos, y salir con un plan claro y su presupuesto. Se reserva con un depósito de $50 que se abona a tu tratamiento.",
+      text: "30 minutos para evaluar tu piel y tus objetivos, y salir con un plan claro y su presupuesto. La consulta no tiene costo.",
       cta: "Reservar consulta",
     },
     essentials: { title: "Los esenciales", note: "Los tratamientos insignia de la clínica" },
     endolaser: { name: "Endoláser", note: "7 zonas · Depósito $50" },
     eyebrow: "Todos los servicios",
     heading: ["", "servicios", " para reservar"],
-    sub: "Elige un servicio para ver su calendario y reservar al instante. Cada cita se reserva con un depósito de $50 que se abona a tu tratamiento; el precio se define en tu evaluación.",
+    sub: "Elige un servicio para ver su calendario y reservar al instante. La consulta inicial no tiene costo. Los tratamientos se reservan con un depósito de $50 que se abona a tu tratamiento; el precio se define en tu evaluación.",
     search: "Busca un servicio — ej. 'Botox', 'Fotona', 'IV'…",
     all: "Todos",
     empty: "No hay servicios que coincidan con tu búsqueda.",
     book: "Reservar",
     financing: "Financiación disponible",
-    deposit: "Depósito de $50 para reservar",
     depositShort: "Depósito $50",
     bar: {
       aria: "Navegación móvil",
@@ -147,20 +147,19 @@ const T = {
     consult: {
       eyebrow: "Not sure where to start?",
       title: "Initial consultation with Ronal Perdomo Lugo, APRN",
-      text: "30 minutes to assess your skin and your goals, and leave with a clear plan and what it costs. Booked with a $50 deposit that goes toward your treatment.",
+      text: "30 minutes to assess your skin and your goals, and leave with a clear plan and what it costs. The consultation is free.",
       cta: "Book consultation",
     },
     essentials: { title: "The essentials", note: "The clinic's signature treatments" },
     endolaser: { name: "Endolaser", note: "7 areas · $50 deposit" },
     eyebrow: "All services",
     heading: ["", "services", " to book"],
-    sub: "Pick a service to see its calendar and book on the spot. Every visit is booked with a $50 deposit that goes toward your treatment; the price is set at your evaluation.",
+    sub: "Pick a service to see its calendar and book on the spot. The initial consultation is free. Treatments are booked with a $50 deposit that goes toward your treatment; the price is set at your evaluation.",
     search: "Search services — e.g. 'Botox', 'Fotona', 'IV'…",
     all: "All",
     empty: "No services match your search.",
     book: "Book",
     financing: "Financing available",
-    deposit: "$50 deposit to book",
     depositShort: "$50 deposit",
     bar: {
       aria: "Mobile navigation",
@@ -438,7 +437,7 @@ export function BookingPage({ lang, category }: { lang: Lang; category?: string 
                   <div className="card-body">
                     <div className="card-name">{s.name}</div>
                     {s.desc && <div className="card-tag">{s.desc}</div>}
-                    <div className="card-price">{t.deposit}</div>
+                    <div className="card-price">{bookingPrice(s.calendarId, lang)}</div>
                     {s.financing && <div className="ra-x-fin">{t.financing}</div>}
                     <div className="card-meta">
                       {s.minutes} min · {t.book} →

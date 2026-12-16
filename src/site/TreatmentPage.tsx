@@ -14,7 +14,8 @@ import cssD from "@/styles/pages/treatment-d.css?raw";
 import cssE from "@/styles/pages/treatment-e.css?raw";
 import { useTreatmentPage } from "./behaviors";
 import { openBooking } from "./booking-events";
-import { BOOKING_DEPOSIT, SERVICE_INFO } from "./booking-info";
+import { SERVICE_INFO } from "./booking-info";
+import { treatmentBookingPrice } from "./booking-price";
 import { ICONS } from "./icons";
 import type { Lang } from "./lang";
 import { PageStyle } from "./PageStyle";
@@ -105,21 +106,22 @@ function Cta({ data }: { data: CtaData }) {
 
 const CAL_ID = /widget\/booking\/([A-Za-z0-9]+)/;
 
-/** "$50 deposit to book · 30 min" (no prices on the site: the price is set at the evaluation). */
+/** "$50 deposit to book · 30 min" or "Free consultation · 30 min" (no prices on the site: the price is set at the evaluation). */
 function heroPrice(data: CtaData, lang: Lang) {
   const anchors = data.multi ? data.multi.buttons : data.cta ? [data.cta] : [];
   const items = anchors.flatMap((a) => {
-    const p = SERVICE_INFO[a.href.match(CAL_ID)?.[1] ?? ""];
-    return p ? [p] : [];
+    const id = a.href.match(CAL_ID)?.[1] ?? "";
+    const p = SERVICE_INFO[id];
+    return p ? [{ id, ...p }] : [];
   });
   const first = items[0];
   if (!first) return null;
   const minutes = new Set(items.map((p) => p.minutes));
   const duration = minutes.size === 1 ? ` · ${first.minutes} min` : "";
-  const price =
-    lang === "es"
-      ? `Depósito de $${BOOKING_DEPOSIT} para reservar`
-      : `$${BOOKING_DEPOSIT} deposit to book`;
+  const price = treatmentBookingPrice(
+    items.map((p) => p.id),
+    lang,
+  );
   return { price, duration, financing: items.some((p) => p.financing) };
 }
 

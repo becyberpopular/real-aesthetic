@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from "react";
 import { BOOKING_CATEGORIES, bookingUrl } from "./booking-data";
+import { bookingPrice } from "./booking-price";
 import type { Lang } from "./lang";
 
-// Name, duration and the $50 deposit for the pop-up header, by GHL calendar id (the site shows no prices).
+// Name, duration and booking cost for the pop-up header, by GHL calendar id (the site shows no prices).
 const SERVICES = new Map(
   BOOKING_CATEGORIES.flatMap((c) => c.services.map((s) => [s.calendarId, s] as const)),
 );
@@ -12,13 +13,11 @@ const T = {
     eyebrow: "Reservar cita",
     close: "Cerrar",
     loading: "Cargando calendario…",
-    deposit: "Depósito de $50 para reservar",
   },
   en: {
     eyebrow: "Book appointment",
     close: "Close",
     loading: "Loading calendar…",
-    deposit: "$50 deposit to book",
   },
 };
 
@@ -95,7 +94,7 @@ export default function BookingPopup({
             {s && (
               <div className="ra-bk-meta">
                 {s.minutes} min{" · "}
-                <span className="ra-bk-price">{t.deposit}</span>
+                <span className="ra-bk-price">{bookingPrice(calendarId, lang)}</span>
               </div>
             )}
           </div>

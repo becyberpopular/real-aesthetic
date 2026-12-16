@@ -135,6 +135,10 @@ function RootShell({ children }: { children: ReactNode }) {
   );
 }
 
+// The live chat button (added in AI Studio 2026-12-03) has never been on the live site. Its texts are English only,
+// so it stays off until the clinic's go-ahead: set to true to show it on every page.
+const SHOW_CHAT: boolean = false;
+
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
   const hydrated = useHydrated();
@@ -145,7 +149,7 @@ function RootComponent() {
       <Outlet />
       <BookingPopupHost />
       <MetaPixel />
-      {hydrated && <ChatWidget />}
+      {SHOW_CHAT && hydrated && <ChatWidget />}
     </QueryClientProvider>
   );
 }

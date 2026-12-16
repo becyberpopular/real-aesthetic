@@ -112,8 +112,9 @@ export default function TermsEn() {
         <h2>5. Appointments, deposits and cancellations</h2>{" "}
         <p>
           Appointments may be requested through the Site, by phone or via approved messaging
-          channels. Every Appointment is booked with a $50 deposit, which will be applied toward the
-          cost of the Service rendered. The price of the Service is set at your evaluation.
+          channels. The initial consultation is free and takes no deposit. All other Appointments
+          are booked with a $50 deposit, which will be applied toward the cost of the Service
+          rendered. The price of the Service is set at your evaluation.
         </p>{" "}
         <ul>
           <li>
