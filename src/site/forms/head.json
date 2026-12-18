@@ -1,0 +1,85 @@
+{
+  "title": "Formularios para Pacientes · Real Aesthetic Medical Spa",
+  "meta": [
+    {
+      "name": "description",
+      "content": "Busca y completa en línea los formularios de consentimiento e historia clínica de Real Aesthetic Medical Spa en Miami. 23 formularios, en un clic."
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "property": "og:title",
+      "content": "Formularios para Pacientes · Real Aesthetic Medical Spa"
+    },
+    {
+      "property": "og:description",
+      "content": "Busca y completa en línea los formularios de consentimiento e historia clínica de Real Aesthetic Medical Spa en Miami. 23 formularios, en un clic."
+    },
+    {
+      "property": "og:url",
+      "content": "https://realaestheticmedspa.com/forms/"
+    },
+    {
+      "property": "og:locale",
+      "content": "es_US"
+    },
+    {
+      "property": "og:locale:alternate",
+      "content": "en_US"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Real Aesthetic Medical Spa"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "Formularios para Pacientes · Real Aesthetic Medical Spa"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Busca y completa en línea los formularios de consentimiento e historia clínica de Real Aesthetic Medical Spa en Miami. 23 formularios, en un clic."
+    }
+  ],
+  "links": [
+    {
+      "rel": "canonical",
+      "href": "https://realaestheticmedspa.com/forms/"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://realaestheticmedspa.com/forms/",
+      "hrefLang": "en"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://realaestheticmedspa.com/forms/",
+      "hrefLang": "es"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://realaestheticmedspa.com/forms/",
+      "hrefLang": "x-default"
+    }
+  ],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://realaestheticmedspa.com/forms/#webpage",
+      "url": "https://realaestheticmedspa.com/forms/",
+      "name": "Formularios para Pacientes · Real Aesthetic Medical Spa",
+      "description": "Busca y completa en línea los formularios de consentimiento e historia clínica de Real Aesthetic Medical Spa en Miami.",
+      "inLanguage": ["es", "en"],
+      "isPartOf": {
+        "@id": "https://realaestheticmedspa.com/#organization"
+      }
+    }
+  ],
+  "preloadImages": []
+}

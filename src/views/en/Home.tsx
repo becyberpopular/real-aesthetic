@@ -3,6 +3,7 @@ import css from "@/styles/pages/home-en.css?raw";
 import { PageStyle } from "@/site/PageStyle";
 import { SiteChrome } from "@/site/SiteChrome";
 import { SiteLink } from "@/site/SiteLink";
+import { NavFormsLink } from "@/site/NavFormsLink";
 import { useHomePage } from "@/site/behaviors";
 
 export default function HomeEn() {
@@ -55,6 +56,7 @@ export default function HomeEn() {
               Financing
             </SiteLink>
           </li>
+          <NavFormsLink lang="en" />
           <li>
             <SiteLink href="/contact/" style={{ color: "inherit", textDecoration: "none" }}>
               Contact

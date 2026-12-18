@@ -3,6 +3,7 @@ import css from "@/styles/pages/procedures.css?raw";
 import { PageStyle } from "@/site/PageStyle";
 import { SiteChrome } from "@/site/SiteChrome";
 import { SiteLink } from "@/site/SiteLink";
+import { NavFormsLink } from "@/site/NavFormsLink";
 import { useCatalogPage } from "@/site/behaviors";
 
 export default function ProceduresEn() {
@@ -55,6 +56,7 @@ export default function ProceduresEn() {
               Financing
             </SiteLink>
           </li>
+          <NavFormsLink lang="en" />
           <li>
             <SiteLink href="/contact/" style={{ color: "inherit", textDecoration: "none" }}>
               Contact

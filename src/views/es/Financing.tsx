@@ -3,6 +3,7 @@ import css from "@/styles/pages/financing-es.css?raw";
 import { PageStyle } from "@/site/PageStyle";
 import { SiteChrome } from "@/site/SiteChrome";
 import { SiteLink } from "@/site/SiteLink";
+import { NavFormsLink } from "@/site/NavFormsLink";
 import { useFinancingPage } from "@/site/behaviors";
 
 export default function FinancingEs() {
@@ -42,6 +43,7 @@ export default function FinancingEs() {
           <li className="active">
             <SiteLink href="/financiacion/">Financiación</SiteLink>
           </li>
+          <NavFormsLink lang="es" />
           <li>
             <SiteLink href="/contacto/">Contacto</SiteLink>
           </li>

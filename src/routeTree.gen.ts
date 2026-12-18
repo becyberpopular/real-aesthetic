@@ -17,6 +17,7 @@ import { Route as ContactoRouteImport } from './routes/contacto'
 import { Route as ElClubRealAestheticRouteImport } from './routes/el-club-real-aesthetic'
 import { Route as FinanciacionRouteImport } from './routes/financiacion'
 import { Route as FinancingRouteImport } from './routes/financing'
+import { Route as FormsRouteImport } from './routes/forms'
 import { Route as PrivacidadRouteImport } from './routes/privacidad'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as ReservarRouteImport } from './routes/reservar'
@@ -68,6 +69,11 @@ const FinanciacionRoute = FinanciacionRouteImport.update({
 const FinancingRoute = FinancingRouteImport.update({
   id: '/financing',
   path: '/financing',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FormsRoute = FormsRouteImport.update({
+  id: '/forms',
+  path: '/forms',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PrivacidadRoute = PrivacidadRouteImport.update({
@@ -140,6 +146,7 @@ export interface FileRoutesByFullPath {
   '/el-club-real-aesthetic': typeof ElClubRealAestheticRoute
   '/financiacion': typeof FinanciacionRoute
   '/financing': typeof FinancingRoute
+  '/forms': typeof FormsRoute
   '/privacidad': typeof PrivacidadRoute
   '/privacy': typeof PrivacyRoute
   '/reservar': typeof ReservarRoute
@@ -162,6 +169,7 @@ export interface FileRoutesByTo {
   '/el-club-real-aesthetic': typeof ElClubRealAestheticRoute
   '/financiacion': typeof FinanciacionRoute
   '/financing': typeof FinancingRoute
+  '/forms': typeof FormsRoute
   '/privacidad': typeof PrivacidadRoute
   '/privacy': typeof PrivacyRoute
   '/reservar': typeof ReservarRoute
@@ -185,6 +193,7 @@ export interface FileRoutesById {
   '/el-club-real-aesthetic': typeof ElClubRealAestheticRoute
   '/financiacion': typeof FinanciacionRoute
   '/financing': typeof FinancingRoute
+  '/forms': typeof FormsRoute
   '/privacidad': typeof PrivacidadRoute
   '/privacy': typeof PrivacyRoute
   '/reservar': typeof ReservarRoute
@@ -209,6 +218,7 @@ export interface FileRouteTypes {
     | '/el-club-real-aesthetic'
     | '/financiacion'
     | '/financing'
+    | '/forms'
     | '/privacidad'
     | '/privacy'
     | '/reservar'
@@ -231,6 +241,7 @@ export interface FileRouteTypes {
     | '/el-club-real-aesthetic'
     | '/financiacion'
     | '/financing'
+    | '/forms'
     | '/privacidad'
     | '/privacy'
     | '/reservar'
@@ -253,6 +264,7 @@ export interface FileRouteTypes {
     | '/el-club-real-aesthetic'
     | '/financiacion'
     | '/financing'
+    | '/forms'
     | '/privacidad'
     | '/privacy'
     | '/reservar'
@@ -276,6 +288,7 @@ export interface RootRouteChildren {
   ElClubRealAestheticRoute: typeof ElClubRealAestheticRoute
   FinanciacionRoute: typeof FinanciacionRoute
   FinancingRoute: typeof FinancingRoute
+  FormsRoute: typeof FormsRoute
   PrivacidadRoute: typeof PrivacidadRoute
   PrivacyRoute: typeof PrivacyRoute
   ReservarRoute: typeof ReservarRoute
@@ -346,6 +359,13 @@ declare module '@tanstack/react-router' {
       path: '/financing'
       fullPath: '/financing'
       preLoaderRoute: typeof FinancingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/forms': {
+      id: '/forms'
+      path: '/forms'
+      fullPath: '/forms'
+      preLoaderRoute: typeof FormsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/privacidad': {
@@ -444,6 +464,7 @@ const rootRouteChildren: RootRouteChildren = {
   ElClubRealAestheticRoute: ElClubRealAestheticRoute,
   FinanciacionRoute: FinanciacionRoute,
   FinancingRoute: FinancingRoute,
+  FormsRoute: FormsRoute,
   PrivacidadRoute: PrivacidadRoute,
   PrivacyRoute: PrivacyRoute,
   ReservarRoute: ReservarRoute,

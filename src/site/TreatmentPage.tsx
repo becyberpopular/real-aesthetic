@@ -22,6 +22,7 @@ import { RelatedTreatments } from "./RelatedTreatments";
 import REP from "./reputation.json";
 import { SiteChrome } from "./SiteChrome";
 import { SiteLink } from "./SiteLink";
+import { NavFormsLink } from "./NavFormsLink";
 
 const CSS: Record<string, string> = { a: cssA, b: cssB, c: cssC, d: cssD, e: cssE };
 
@@ -385,6 +386,7 @@ export function TreatmentPage({ t }: { t: Treatment }) {
               </SiteLink>
             </li>
           ))}
+          <NavFormsLink lang={t.lang} />
         </ul>
         <SiteLink href={nav.book} className="nav-cta">
           {t.navCta}
