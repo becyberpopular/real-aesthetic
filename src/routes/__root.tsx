@@ -12,13 +12,10 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import enhanceCss from "../site/enhance.css?url";
-import chatCss from "../site/chat/chat.css?url";
 import { reportVibeError } from "../lib/vibe-error-reporting";
 import { langFromPath } from "../site/lang";
 import { BookingPopupHost } from "../site/BookingPopupHost";
 import { MetaPixel, PIXEL_ID } from "../site/MetaPixel";
-import { ChatWidget } from "../site/chat/ChatWidget";
-import { useHydrated } from "../hooks/use-hydrated";
 import NotFoundEs from "../views/es/NotFound";
 import notFoundHead from "../views/es/NotFound.head.json";
 
@@ -101,7 +98,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "stylesheet", href: FONTS },
       { rel: "stylesheet", href: appCss },
       { rel: "stylesheet", href: enhanceCss },
-      { rel: "stylesheet", href: chatCss },
     ],
   }),
   shellComponent: RootShell,
@@ -114,12 +110,19 @@ function RootShell({ children }: { children: ReactNode }) {
   // Spanish is the default language; English pages live under /en/, /about/, /procedures/…
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   return (
-    <html lang={langFromPath(pathname)}>
+    <html lang={langFromPath(pathname)} suppressHydrationWarning>
       <head>
         <HeadContent />
       </head>
       <body>
         {children}
+        {/* Global A2P chat widget — loaded once for every page of the site. */}
+        <script
+          src="https://widgets.leadconnectorhq.com/loader.js"
+          data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js"
+          data-widget-id="6b25ca1fd600373a2e646312"
+          suppressHydrationWarning
+        />
         <noscript>
           <img
             height="1"
@@ -137,7 +140,6 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
-  const hydrated = useHydrated();
 
   return (
     <QueryClientProvider client={queryClient}>
@@ -145,7 +147,6 @@ function RootComponent() {
       <Outlet />
       <BookingPopupHost />
       <MetaPixel />
-      {hydrated && <ChatWidget />}
     </QueryClientProvider>
   );
 }
