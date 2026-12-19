@@ -120,7 +120,7 @@ function RootShell({ children }: { children: ReactNode }) {
         <script
           src="https://widgets.leadconnectorhq.com/loader.js"
           data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js"
-          data-widget-id="6b25ca1fd600373a2e646312"
+          data-widget-id="6b25d13163d323d555ac2e48"
           suppressHydrationWarning
         />
         <noscript>
