@@ -3,6 +3,7 @@ import css from "@/styles/pages/about.css?raw";
 import { PageStyle } from "@/site/PageStyle";
 import { SiteChrome } from "@/site/SiteChrome";
 import { SiteLink } from "@/site/SiteLink";
+import { NavFormsLink } from "@/site/NavFormsLink";
 import { useTopNavOnScroll } from "@/site/behaviors";
 
 export default function AboutEs() {
@@ -55,6 +56,7 @@ export default function AboutEs() {
               Financiación
             </SiteLink>
           </li>
+          <NavFormsLink lang="es" />
           <li>
             <SiteLink href="/contacto/" style={{ color: "inherit", textDecoration: "none" }}>
               Contacto

@@ -8,6 +8,7 @@ import { PageStyle } from "./PageStyle";
 import REP from "./reputation.json";
 import { SiteChrome } from "./SiteChrome";
 import { SiteLink } from "./SiteLink";
+import { NavFormsLink } from "./NavFormsLink";
 
 // The catalog page's styles, plus the deposit line and the duration / "Book" label on each card,
 // the trust strip under the title, and the "start here" block (consultation + signature treatments).
@@ -280,6 +281,7 @@ export function BookingPage({ lang, category }: { lang: Lang; category?: string 
               </SiteLink>
             </li>
           ))}
+          <NavFormsLink lang={lang} />
         </ul>
         <SiteLink href={lang === "es" ? "/reservar/" : "/book/"} className="nav-cta">
           {t.navCta}

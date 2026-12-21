@@ -3,6 +3,7 @@ import css from "@/styles/pages/terms.css?raw";
 import { PageStyle } from "@/site/PageStyle";
 import { SiteChrome } from "@/site/SiteChrome";
 import { SiteLink } from "@/site/SiteLink";
+import { NavFormsLink } from "@/site/NavFormsLink";
 
 export default function TermsEs() {
   return (
@@ -36,6 +37,7 @@ export default function TermsEs() {
               Financiación
             </SiteLink>
           </li>
+          <NavFormsLink lang="es" />
         </ul>{" "}
         <SiteLink href="/reservar/" className="nav-cta">
           Reservar

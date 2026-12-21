@@ -3,6 +3,7 @@ import css from "@/styles/pages/contact.css?raw";
 import { PageStyle } from "@/site/PageStyle";
 import { SiteChrome } from "@/site/SiteChrome";
 import { SiteLink } from "@/site/SiteLink";
+import { NavFormsLink } from "@/site/NavFormsLink";
 import { useContactPage } from "@/site/behaviors";
 
 export default function ContactEs() {
@@ -46,6 +47,7 @@ export default function ContactEs() {
               Financiación
             </SiteLink>
           </li>
+          <NavFormsLink lang="es" />
           <li className="active">
             <SiteLink href="/contacto/">Contacto</SiteLink>
           </li>

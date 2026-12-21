@@ -18,6 +18,7 @@ const STRINGS = {
       { href: "/about/", label: "Practitioner" },
       { href: "/the-real-aesthetic-club/", label: "The Club" },
       { href: "/financing/", label: "Financing" },
+      { href: "/forms/", label: "Forms" },
       { href: "/contact/", label: "Contact" },
     ],
     // Phones book from the menu: the booking page lists every service (consultation card first).
@@ -37,6 +38,7 @@ const STRINGS = {
       { href: "/sobre/", label: "Especialista" },
       { href: "/el-club-real-aesthetic/", label: "El Club" },
       { href: "/financiacion/", label: "Financiación" },
+      { href: "/forms/", label: "Formularios" },
       { href: "/contacto/", label: "Contacto" },
     ],
     cta: { href: "/reservar/", label: "Reservar cita" },
