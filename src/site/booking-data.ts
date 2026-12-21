@@ -1,6 +1,6 @@
 // Bookable services shown on /reservar/ and /book/. Each one opens its own GHL calendar.
-// Generated from the GHL import (Clients/Real Aesthetic Medical Spa/_build/tools/build-booking.cjs). No prices: treatments
-// are booked with a $50 deposit and priced at the evaluation; the initial consultation is free (booking-price.ts).
+// Generated from the GHL import (Clients/Real Aesthetic Medical Spa/_build/tools/build-booking.cjs). No prices: every
+// service is booked with a $50 deposit and priced at the evaluation.
 export const BOOKING_BASE = "https://api.leadconnectorhq.com/widget/booking/";
 
 export type BookingService = {

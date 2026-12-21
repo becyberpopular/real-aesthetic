@@ -217,13 +217,13 @@ export default function ClubEn() {
             Questions about the Club? <em>Let's talk</em>.
           </h2>{" "}
           <p className="lede">
-            A free 45-minute consultation to understand your skin, your goals and how the Club can
+            A 45-minute consultation to understand your skin, your goals and how the Club can
             support you. No obligation, with the eye of our clinical team.
           </p>{" "}
           <div className="ctas">
             {" "}
             <SiteLink className="primary" href="/book/">
-              Book a free consultation →
+              Book a consultation →
             </SiteLink>{" "}
             <a
               className="secondary"

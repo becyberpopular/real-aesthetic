@@ -217,13 +217,13 @@ export default function ClubEs() {
             ¿Tienes dudas sobre el Club? <em>Conversemos</em>.
           </h2>{" "}
           <p className="lede">
-            Una consulta gratuita de 45 minutos para entender tu piel, tus objetivos y cómo el Club
+            Una consulta de 45 minutos para entender tu piel, tus objetivos y cómo el Club
             puede acompañarte. Sin compromiso, con la mirada de nuestro equipo clínico.
           </p>{" "}
           <div className="ctas">
             {" "}
             <SiteLink className="primary" href="/reservar/">
-              Reservar consulta gratuita →
+              Reservar consulta →
             </SiteLink>{" "}
             <a
               className="secondary"

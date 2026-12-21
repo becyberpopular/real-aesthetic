@@ -114,9 +114,9 @@ export default function TermsEs() {
         <h2>5. Citas, depósitos y cancelaciones</h2>{" "}
         <p>
           Las Citas pueden solicitarse a través del Sitio, por teléfono o por los canales de
-          mensajería autorizados. La consulta inicial no tiene costo ni requiere depósito. Las demás
-          Citas se reservan con un depósito de $50, que se aplicará al coste del Servicio
-          efectivamente realizado. El precio del Servicio se define en su evaluación.
+          mensajería autorizados. Cada Cita se reserva con un depósito de $50, que se aplicará al
+          coste del Servicio efectivamente realizado. El precio del Servicio se define en su
+          evaluación.
         </p>{" "}
         <ul>
           <li>
