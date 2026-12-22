@@ -125,16 +125,17 @@ export default function ClubEs() {
                   className="primary"
                   target="_blank"
                   rel="noopener"
-                  href="https://wa.me/17862443722?text=Hola%2C%20quiero%20unirme%20al%20Club%20Real%20Aesthetic"
+                  href="https://api.becyberpopular.com/payment-link/6b2ae1f7a17ab0498e058838"
                 >
-                  Unirme por WhatsApp →
+                  Unirme al Club →
                 </a>{" "}
                 <SiteLink className="secondary" href="/reservar/">
                   Reservar consulta
                 </SiteLink>{" "}
               </div>{" "}
               <p className="fine">
-                Nuestro equipo te confirma los detalles antes de inscribirte.
+                Se cobran $199 cada mes al método de pago que uses. ¿Dudas antes de unirte?
+                Escríbenos por WhatsApp.
               </p>{" "}
             </div>{" "}
           </article>{" "}
@@ -194,7 +195,10 @@ export default function ClubEs() {
               <div className="body">
                 {" "}
                 <h3>Cómo unirte</h3>{" "}
-                <p>Escríbenos por WhatsApp y nuestro equipo te ayuda con la inscripción.</p>{" "}
+                <p>
+                  Inscríbete y paga en línea con el botón Unirme al Club. Para reservar tu láser del
+                  mes, llámanos o escríbenos por WhatsApp.
+                </p>{" "}
               </div>{" "}
             </article>{" "}
           </div>{" "}

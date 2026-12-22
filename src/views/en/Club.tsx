@@ -125,16 +125,17 @@ export default function ClubEn() {
                   className="primary"
                   target="_blank"
                   rel="noopener"
-                  href="https://wa.me/17862443722?text=Hi%2C%20I%27d%20like%20to%20join%20The%20Real%20Aesthetic%20Club"
+                  href="https://api.becyberpopular.com/payment-link/6b2ae1f7a17ab0498e058838"
                 >
-                  Join on WhatsApp →
+                  Join the Club →
                 </a>{" "}
                 <SiteLink className="secondary" href="/book/">
                   Book a consultation
                 </SiteLink>{" "}
               </div>{" "}
               <p className="fine">
-                Our team confirms the details with you before you sign up.
+                $199 is charged every month to the payment method you use. Questions before joining?
+                Write to us on WhatsApp.
               </p>{" "}
             </div>{" "}
           </article>{" "}
@@ -194,7 +195,10 @@ export default function ClubEn() {
               <div className="body">
                 {" "}
                 <h3>How to join</h3>{" "}
-                <p>Write to us on WhatsApp and our team will help you sign up.</p>{" "}
+                <p>
+                  Sign up and pay online with the Join the Club button. To book your monthly laser,
+                  call us or write to us on WhatsApp.
+                </p>{" "}
               </div>{" "}
             </article>{" "}
           </div>{" "}
