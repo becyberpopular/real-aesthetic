@@ -1,5 +1,5 @@
 /**
- * The 23 patient surveys hosted on the clinic's form platform.
+ * The 25 patient surveys hosted on the clinic's form platform.
  * Names are the exact titles shown to patients (mixed Spanish/English on purpose);
  * `url` is the live survey link opened in a new tab from /forms.
  */
@@ -9,6 +9,10 @@ export type PatientForm = {
 };
 
 export const PATIENT_FORMS: PatientForm[] = [
+  {
+    name: "CLINIC POLICIES",
+    url: "https://api.becyberpopular.com/widget/survey/wQKEeIpscaOFTKyS9vUi",
+  },
   {
     name: "CONSENT PÉPTIDES SPAN",
     url: "https://api.becyberpopular.com/widget/survey/O8Cq0A7d3nN9gOunGXRt",
@@ -100,6 +104,10 @@ export const PATIENT_FORMS: PatientForm[] = [
   {
     name: "Platelet Rich Plasma PRP Consent",
     url: "https://api.becyberpopular.com/widget/survey/s54hH6JbB2SrupGpyjUI",
+  },
+  {
+    name: "POLÍTICAS DE LA CLÍNICA",
+    url: "https://api.becyberpopular.com/widget/survey/uSgjOU2wrLiWEluOlKKG",
   },
 ];
 

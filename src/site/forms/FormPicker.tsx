@@ -69,7 +69,7 @@ type Props = {
 };
 
 /**
- * Searchable dropdown over the 23 patient forms.
+ * Searchable dropdown over the 25 patient forms.
  * Filtering is case- and accent-insensitive; the list is keyboard navigable and
  * scrolls inside the panel so it stays usable on a 393px-wide phone.
  */
