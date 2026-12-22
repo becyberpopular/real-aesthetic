@@ -65,8 +65,8 @@ export default function ClubEn() {
             Welcome to <em>The Real Aesthetic Club</em>.
           </h1>{" "}
           <p className="lede">
-            One single plan, designed for those who see continuous care in their skin: accumulating
-            credit, member pricing and exclusive benefits.
+            One single plan at $199 a month: a Fotona laser every month and 15% off all products and
+            services.
           </p>{" "}
         </section>{" "}
         <section className="pillars">
@@ -74,23 +74,23 @@ export default function ClubEn() {
           <header className="pillars-header">
             {" "}
             <h2>
-              The spirit of the Club — three principles that <em>protect those who belong</em>.
+              The Club in a few words — three reasons to <em>care for yourself all year</em>.
             </h2>{" "}
           </header>{" "}
           <div className="pillars-grid">
             {" "}
             <article className="pillar">
               {" "}
-              <h3>Credit that stacks</h3>{" "}
-              <p>What you don't use this month waits for you next month.</p>{" "}
+              <h3>One Fotona laser a month</h3>{" "}
+              <p>One session included every month with your membership.</p>{" "}
             </article>{" "}
             <article className="pillar">
               {" "}
-              <h3>Reserved slots</h3> <p>Guaranteed availability in premium time slots.</p>{" "}
+              <h3>15% off everything</h3> <p>On all of the clinic's products and services.</p>{" "}
             </article>{" "}
             <article className="pillar">
               {" "}
-              <h3>Member pricing</h3> <p>Exclusive rates on Botox, fillers and laser.</p>{" "}
+              <h3>One simple plan</h3> <p>$199 a month, with no tiers to compare.</p>{" "}
             </article>{" "}
           </div>{" "}
         </section>{" "}
@@ -106,29 +106,17 @@ export default function ClubEn() {
                 $199 <em>/ month</em>
               </p>{" "}
               <p className="desc">
-                One simple plan to treat yourself all year long: earn credit, save on every
-                treatment, and unlock exclusive member perks.
+                Made for those who care for their skin all year long: a laser session included every
+                month and savings on everything else.
               </p>{" "}
               <span className="perks-label">Every month</span>{" "}
               <ul>
                 <li>
-                  <strong>$100 Beauty Bank every month</strong> — Accumulating credit toward your
-                  favorite treatments: Fotona, laser hair removal, facials, injectables, IV therapy,
-                  body treatments, and more.
+                  <strong>1 Fotona laser a month</strong> — Excludes Fotona 4D and full body laser
+                  hair removal.
                 </li>
                 <li>
-                  <strong>15% off</strong> — On all aesthetic and laser treatments.
-                </li>
-                <li>
-                  <strong>A complimentary laser upgrade every month</strong> — One included laser
-                  upgrade monthly.
-                </li>
-                <li>
-                  <strong>Priority scheduling</strong> — Preferred booking as a member.
-                </li>
-                <li>
-                  <strong>Member-only pricing &amp; events</strong> — Fotona Member Days, Botox
-                  Days, and VIP events.
+                  <strong>15% off</strong> — On all products and services.
                 </li>
               </ul>{" "}
               <div className="ctas">
@@ -137,17 +125,16 @@ export default function ClubEn() {
                   className="primary"
                   target="_blank"
                   rel="noopener"
-                  href="https://be.realaestheticmedspa.com/payment-link/6a3fffdb9b12592b36824d9f"
+                  href="https://wa.me/17862443722?text=Hi%2C%20I%27d%20like%20to%20join%20The%20Real%20Aesthetic%20Club"
                 >
-                  Join the Club →
+                  Join on WhatsApp →
                 </a>{" "}
                 <SiteLink className="secondary" href="/book/">
                   Book a consultation
                 </SiteLink>{" "}
               </div>{" "}
               <p className="fine">
-                3-month minimum commitment. Auto-renews. Non-transferable. Benefits valid for active
-                members.
+                Our team confirms the details with you before you sign up.
               </p>{" "}
             </div>{" "}
           </article>{" "}
@@ -157,11 +144,10 @@ export default function ClubEn() {
           <header className="rules-header">
             {" "}
             <h2>
-              The rules of the Club — agreements that <em>protect the Club</em>.
+              How the Club works — what to know <em>before you join</em>.
             </h2>{" "}
             <p className="lede">
-              Four agreements that keep the Club exclusive, results consistent and the calendar
-              real.
+              What your monthly laser includes, where your 15% applies and how to sign up.
             </p>{" "}
           </header>{" "}
           <div className="rules-grid">
@@ -171,9 +157,10 @@ export default function ClubEn() {
               <div className="num">01</div>{" "}
               <div className="body">
                 {" "}
-                <h3>Three-month commitment</h3>{" "}
+                <h3>Your monthly laser</h3>{" "}
                 <p>
-                  So transformation has time to manifest and benefits accumulate real value.
+                  Every month includes one Fotona laser session. Fotona 4D and full body laser hair
+                  removal don't count as the monthly laser.
                 </p>{" "}
               </div>{" "}
             </article>{" "}
@@ -182,9 +169,10 @@ export default function ClubEn() {
               <div className="num">02</div>{" "}
               <div className="body">
                 {" "}
-                <h3>Accumulating credit</h3>{" "}
+                <h3>Your 15% applies there too</h3>{" "}
                 <p>
-                  Your Beauty Bank grows every month and you never lose it for not using it in time.
+                  Fotona 4D and full body laser hair removal do get your 15% off, like all products
+                  and services.
                 </p>{" "}
               </div>{" "}
             </article>{" "}
@@ -193,10 +181,10 @@ export default function ClubEn() {
               <div className="num">03</div>{" "}
               <div className="body">
                 {" "}
-                <h3>Limited slots</h3>{" "}
+                <h3>Ideal if you need several sessions</h3>{" "}
                 <p>
-                  Real, reserved seats. Exclusivity exists because we look after those already
-                  inside.
+                  Many treatments take several sessions. As a member, your 15% off applies to each
+                  one.
                 </p>{" "}
               </div>{" "}
             </article>{" "}
@@ -205,10 +193,8 @@ export default function ClubEn() {
               <div className="num">04</div>{" "}
               <div className="body">
                 {" "}
-                <h3>Auto-renewal</h3>{" "}
-                <p>
-                  It renews every month; you can cancel any time once the commitment is complete.
-                </p>{" "}
+                <h3>How to join</h3>{" "}
+                <p>Write to us on WhatsApp and our team will help you sign up.</p>{" "}
               </div>{" "}
             </article>{" "}
           </div>{" "}

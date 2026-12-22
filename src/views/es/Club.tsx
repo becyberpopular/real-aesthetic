@@ -65,8 +65,8 @@ export default function ClubEs() {
             Bienvenida al <em>Club Real Aesthetic</em>.
           </h1>{" "}
           <p className="lede">
-            Un solo plan, pensado para quienes ven en su piel un cuidado continuo: crédito
-            acumulable, precios de socio y beneficios exclusivos.
+            Un solo plan de $199 al mes: un láser Fotona cada mes y 15% de descuento en todos los
+            productos y servicios.
           </p>{" "}
         </section>{" "}
         <section className="pillars">
@@ -74,23 +74,23 @@ export default function ClubEs() {
           <header className="pillars-header">
             {" "}
             <h2>
-              El espíritu del Club — tres principios que <em>protegen a quienes pertenecen</em>.
+              El Club en pocas palabras — tres razones para <em>cuidarte todo el año</em>.
             </h2>{" "}
           </header>{" "}
           <div className="pillars-grid">
             {" "}
             <article className="pillar">
               {" "}
-              <h3>Crédito que se acumula</h3>{" "}
-              <p>Lo que no usas este mes, te espera el siguiente.</p>{" "}
+              <h3>Un láser Fotona al mes</h3>{" "}
+              <p>Una sesión incluida cada mes en tu membresía.</p>{" "}
             </article>{" "}
             <article className="pillar">
               {" "}
-              <h3>Slots reservados</h3> <p>Disponibilidad garantizada en horarios premium.</p>{" "}
+              <h3>15% en todo</h3> <p>En todos los productos y servicios de la clínica.</p>{" "}
             </article>{" "}
             <article className="pillar">
               {" "}
-              <h3>Precios miembro</h3> <p>Tarifas exclusivas en Botox, fillers y láser.</p>{" "}
+              <h3>Un solo plan</h3> <p>$199 al mes, sin niveles que comparar.</p>{" "}
             </article>{" "}
           </div>{" "}
         </section>{" "}
@@ -106,30 +106,17 @@ export default function ClubEs() {
                 $199 <em>/ mes</em>
               </p>{" "}
               <p className="desc">
-                Un solo plan, pensado para consentirte todo el año: acumula crédito, ahorra en cada
-                tratamiento y accede a beneficios exclusivos de socio.
+                Pensado para quienes cuidan su piel todo el año: un láser incluido cada mes y ahorro
+                en todo lo demás.
               </p>{" "}
               <span className="perks-label">Cada mes</span>{" "}
               <ul>
                 <li>
-                  <strong>Beauty Bank de $100 cada mes</strong> — Crédito acumulable para tus
-                  tratamientos favoritos: Fotona, depilación láser, faciales, inyectables, IV
-                  therapy, tratamientos corporales y más.
+                  <strong>1 láser Fotona al mes</strong> — No incluye Fotona 4D ni depilación láser
+                  de cuerpo completo.
                 </li>
                 <li>
-                  <strong>15% de descuento</strong> — En todos los tratamientos estéticos y de
-                  láser.
-                </li>
-                <li>
-                  <strong>Upgrade de láser de cortesía cada mes</strong> — Una mejora de láser
-                  incluida al mes.
-                </li>
-                <li>
-                  <strong>Prioridad para reservar</strong> — Agenda preferente como socio.
-                </li>
-                <li>
-                  <strong>Precios y eventos exclusivos</strong> — Solo para socios: Fotona Member
-                  Days, Botox Days y eventos VIP.
+                  <strong>15% de descuento</strong> — En todos los productos y servicios.
                 </li>
               </ul>{" "}
               <div className="ctas">
@@ -138,17 +125,16 @@ export default function ClubEs() {
                   className="primary"
                   target="_blank"
                   rel="noopener"
-                  href="https://be.realaestheticmedspa.com/payment-link/6a3fffdb9b12592b36824d9f"
+                  href="https://wa.me/17862443722?text=Hola%2C%20quiero%20unirme%20al%20Club%20Real%20Aesthetic"
                 >
-                  Unirme al Club →
+                  Unirme por WhatsApp →
                 </a>{" "}
                 <SiteLink className="secondary" href="/reservar/">
                   Reservar consulta
                 </SiteLink>{" "}
               </div>{" "}
               <p className="fine">
-                Compromiso mínimo de 3 meses. Se renueva automáticamente. No transferible.
-                Beneficios válidos para socios activos.
+                Nuestro equipo te confirma los detalles antes de inscribirte.
               </p>{" "}
             </div>{" "}
           </article>{" "}
@@ -158,11 +144,10 @@ export default function ClubEs() {
           <header className="rules-header">
             {" "}
             <h2>
-              Las reglas del Club — acuerdos que <em>protegen el Club</em>.
+              Cómo funciona el Club — lo que debes saber <em>antes de unirte</em>.
             </h2>{" "}
             <p className="lede">
-              Cuatro acuerdos que mantienen el Club exclusivo, los resultados consistentes y la
-              agenda real.
+              Qué incluye tu láser del mes, dónde se aplica tu 15% y cómo inscribirte.
             </p>{" "}
           </header>{" "}
           <div className="rules-grid">
@@ -172,10 +157,10 @@ export default function ClubEs() {
               <div className="num">01</div>{" "}
               <div className="body">
                 {" "}
-                <h3>Compromiso de tres meses</h3>{" "}
+                <h3>Tu láser del mes</h3>{" "}
                 <p>
-                  Para que la transformación tenga tiempo de manifestarse y los beneficios acumulen
-                  valor real.
+                  Cada mes tienes una sesión de láser Fotona incluida. Fotona 4D y la depilación
+                  láser de cuerpo completo no entran como láser del mes.
                 </p>{" "}
               </div>{" "}
             </article>{" "}
@@ -184,8 +169,11 @@ export default function ClubEs() {
               <div className="num">02</div>{" "}
               <div className="body">
                 {" "}
-                <h3>Crédito acumulable</h3>{" "}
-                <p>Tu Beauty Bank suma cada mes y nunca pierdes por no usarlo a tiempo.</p>{" "}
+                <h3>Tu 15% también aplica ahí</h3>{" "}
+                <p>
+                  Fotona 4D y la depilación de cuerpo completo sí tienen tu 15%, igual que todos los
+                  productos y servicios.
+                </p>{" "}
               </div>{" "}
             </article>{" "}
             <article className="rule">
@@ -193,10 +181,10 @@ export default function ClubEs() {
               <div className="num">03</div>{" "}
               <div className="body">
                 {" "}
-                <h3>Slots limitados</h3>{" "}
+                <h3>Ideal si necesitas varias sesiones</h3>{" "}
                 <p>
-                  Plazas reales y reservadas. La exclusividad existe porque cuidamos a quien ya está
-                  dentro.
+                  Muchos tratamientos se hacen en varias sesiones. Como socio, el 15% se aplica a
+                  cada una.
                 </p>{" "}
               </div>{" "}
             </article>{" "}
@@ -205,10 +193,8 @@ export default function ClubEs() {
               <div className="num">04</div>{" "}
               <div className="body">
                 {" "}
-                <h3>Renovación automática</h3>{" "}
-                <p>
-                  Se renueva cada mes; puedes cancelar cuando quieras al terminar el compromiso.
-                </p>{" "}
+                <h3>Cómo unirte</h3>{" "}
+                <p>Escríbenos por WhatsApp y nuestro equipo te ayuda con la inscripción.</p>{" "}
               </div>{" "}
             </article>{" "}
           </div>{" "}
@@ -219,8 +205,8 @@ export default function ClubEs() {
             ¿Tienes dudas sobre el Club? <em>Conversemos</em>.
           </h2>{" "}
           <p className="lede">
-            Una consulta de 45 minutos para entender tu piel, tus objetivos y cómo el Club
-            puede acompañarte. Sin compromiso, con la mirada de nuestro equipo clínico.
+            Una consulta de 45 minutos para entender tu piel, tus objetivos y cómo el Club puede
+            acompañarte. Sin compromiso, con la mirada de nuestro equipo clínico.
           </p>{" "}
           <div className="ctas">
             {" "}
