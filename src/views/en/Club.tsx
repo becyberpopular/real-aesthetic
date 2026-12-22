@@ -227,6 +227,10 @@ export default function ClubEn() {
             </a>{" "}
           </div>{" "}
         </section>{" "}
+        <p className="club-smallprint">
+          If you cancel, your Real Aesthetic Club membership ends right away and you lose any
+          remaining benefits, even if the month isn’t over.
+        </p>{" "}
       </main>{" "}
       {/* FOOTER */}{" "}
       <nav className="bottom-bar" aria-label="Mobile navigation">

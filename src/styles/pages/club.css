@@ -665,3 +665,14 @@ main {
     gap: 14px;
   }
 }
+
+.club-smallprint {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 28px 24px;
+  text-align: center;
+  font-family: "Inter", sans-serif;
+  font-size: 0.78rem;
+  line-height: 1.6;
+  color: var(--stone);
+}

@@ -227,6 +227,10 @@ export default function ClubEs() {
             </a>{" "}
           </div>{" "}
         </section>{" "}
+        <p className="club-smallprint">
+          Si cancelas, tu membresía del Real Aesthetic Club termina de inmediato y pierdes los
+          beneficios que te queden, aunque no haya terminado el mes.
+        </p>{" "}
       </main>{" "}
       {/* FOOTER */}{" "}
       <nav className="bottom-bar" aria-label="Mobile navigation">
