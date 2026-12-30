@@ -150,6 +150,7 @@ export const BOOKING_CATEGORIES: BookingCategory[] = [
         financing: false,
         thumb: "/img/thumb/fotona-skin-resurfacing.webp",
       },
+      { calendarId: "o3x2HJxU15d3C8D0A170", es: "Fotona - Estrías", en: "Fotona - Stretch Marks", descEs: "Tratamiento Fotona para mejorar la apariencia de las estrías.", descEn: "Fotona treatment to improve the appearance of stretch marks.", minutes: 60, image: "/img/proc/stretch-marks-laser.webp", keywords: "fotona stretch marks estrias laser", financing: false, thumb: "/img/thumb/stretch-marks-laser.webp" },
       {
         calendarId: "XMj3xHeroZj2gWteHZ7G",
         es: "Fotona - Skin Resurfacing",

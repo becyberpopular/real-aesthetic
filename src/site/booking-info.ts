@@ -38,6 +38,7 @@ export const SERVICE_INFO: Record<string, { minutes: number; financing: boolean 
     minutes: 60,
     financing: false,
   },
+  o3x2HJxU15d3C8D0A170: { minutes: 60, financing: false },
   XMj3xHeroZj2gWteHZ7G: {
     minutes: 60,
     financing: false,
